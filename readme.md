@@ -24,6 +24,7 @@ Notion is several things at once: notes, a wiki, databases and task boards. Few 
 - [Standard Notes](https://standardnotes.com) - Encrypted notes built to last for decades.
 - [SiYuan](https://b3log.org/siyuan/en/) - An open-source, local-first notebook with blocks and databases.
 - [Trilium](https://github.com/TriliumNext/Trilium) - An open-source notebook for large, tree-shaped collections of notes.
+- [Knovum](https://github.com/madebyzan/knovum) - An open-source canvas for notes, PDFs, scans and recordings, transcribed and OCR'd on your own machine, with search hits that point back to the page or second of audio; free under MIT for macOS and Windows, and questions need a model you configure yourself.
 
 ## Open-source workspaces
 
