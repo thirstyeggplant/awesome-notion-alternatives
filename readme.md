@@ -44,6 +44,7 @@ Notion is several things at once: notes, a wiki, databases and task boards. Few 
 - [Nuclino](https://www.nuclino.com) - A light, quick wiki for teams.
 - [Craft](https://www.craft.do) - Handsome documents, strongest on Apple devices.
 - [Capacities](https://capacities.io) - Notes as typed objects: people, books, meetings.
+- [ReMynd](https://remyndai.com) - macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
 
 ## Outliners and linked notes
 
